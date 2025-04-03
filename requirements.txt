@@ -1,0 +1,4 @@
+web3
+slither-analyzer
+requests
+colorama
